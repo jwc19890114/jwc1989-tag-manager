@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-tag-suggest",
+  "name": "Qwen Tag Manager",
+  "version": "0.1.0",
+  "minAppVersion": "0.15.0",
+  "description": "自动给笔记打标签",
+  "author": "jwc1989",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

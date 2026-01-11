@@ -1,0 +1,17 @@
+{
+  "name": "jwc1989-tag-manager",
+  "version": "0.1.0",
+  "description": "Obsidian plugin to generate tags using Qwen (DashScope compatible).",
+  "main": "main.js",
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs development",
+    "clean": "rmdir /s /q dist .cache 2>nul || exit 0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "esbuild": "^0.20.2",
+    "obsidian": "^1.5.11",
+    "typescript": "^5.4.5"
+  }
+}
